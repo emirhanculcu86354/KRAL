@@ -15,8 +15,8 @@ KINGDOM - YAYINLAMA REHBERI
    - Embed options: 1280 x 720, "Fullscreen button" acik, "Mobile friendly" acik (Landscape).
    - Kapak gorseli: oyunda P tusu (fotograf modu) + Enter ile ekran goruntusu al.
    - Fiyat: ucretsiz ya da "No payments"/"Donate". Visibility: Public > Save.
-   - Not: Modeller Kenney ve KayKit (CC0) - ticari kullanim dahil serbest, isim vermek sart degil
-     ama sayfaya "Assets: Kenney.nl, KayKit by Kay Lousberg (CC0)" yazmak guzel olur.
+   - Not: 3B modeller bu oyun icin yapildi, senindir. Sesler Kenney.nl (CC0): ticari kullanim serbest,
+     isim vermek sart degil.
 
 3) ANDROID UYGULAMASI (APK / Play Store)
    - Once oyunu GitHub Pages'e koy (madde 1).

@@ -18,11 +18,12 @@ Ana menü → Online → "Yeni oda" ile kod al, arkadaşın aynı kodla "Odaya k
 - `EXE-YAP.bat` → `dist` klasörüne taşınabilir `.exe` oluşturur.
 
 ## Dosyalar
-- `index.html` — oyun mantığı ve arayüz
-- `models.js` — 3B bina/karakter modellerini birleştiren kütüphane
-- `assets.js` — gömülü modeller, dokular ve sesler (~10 MB)
-- `three.min.js`, `GLTFLoader.js`, `SkeletonUtils.js` — Three.js r128
+- `index.html`: oyun mantığı ve arayüz
+- `gfx.js`: ışık, gökyüzü ve görüntü efektleri
+- `kr4.js`: bina, karakter ve hayvan kütüphanesi
+- `world4.js`: arazi, çimen, su, sis
+- `assets4.js`: modeller ve dokular (~9 MB), `sounds.js`: ses efektleri
+- `three.min.js`: Three.js r128
 
 ## Emeği geçenler
-3B modeller ve sesler: [Kenney.nl](https://kenney.nl) (CC0) — Castle Kit, Fantasy Town Kit, Nature Kit, Survival Kit, RPG Audio, Impact Sounds, Music Jingles.
-Karakterler: [KayKit — Kay Lousberg](https://kaylousberg.itch.io) (CC0) — Adventurers, Skeletons, Medieval Hexagon.
+3B modeller, dokular ve animasyonlar bu oyun için yapıldı (Blender + Python). Ses efektleri: [Kenney.nl](https://kenney.nl) (CC0).

@@ -1,4 +1,4 @@
-KINGDOM - PC SURUMU (Surum 3.5)
+KINGDOM - PC SURUMU (Surum 4.0)
 
 1) Node.js'i kur (https://nodejs.org - LTS surumu). Bir kere yapman yeterli.
 2) Bu klasorde EXE-YAP.bat dosyasina cift tikla.
@@ -9,6 +9,14 @@ KINGDOM - PC SURUMU (Surum 3.5)
 Oyun icinde: F11 = tam ekran.
 Kontroller: sol tik insa/sec, sag tik surukle kamera, WASD gez, tekerlek zoom,
 Q/E dondur, X yik, 1-0 bina sec, Bosluk duraklat. Sol ustteki mini haritaya tiklayarak hizli gez.
+
+SURUM 4.0 YENILIKLERI
+- Butun 3B modeller bastan yapildi (Blender + Python): 34 yapi x 5 seviye x 4 cag, agaclar,
+  daglar, hayvanlar, ordu, orklar, iskeletler, ejderha. Hazir model kalmadi.
+- Yeni isik motoru: gun dogumu/batimi, gece pencereleri, isik huzmeleri, bulut golgeleri, alan derinligi.
+- Ruzgarda sallanan cimen, dalgali gol, sonbaharda kizaran, kisin karlanan orman.
+- G tusu: sehrinde kral olarak yuru (WASD, Shift kos, surukle bak, Bosluk kilic, G cik).
+- Oyun yavaslarsa: Ayarlar > Grafik > Orta ya da Dusuk (oyun bunu kendisi de yapar).
 
 SURUM 3.5 YENILIKLERI
 - Her yapi 5 seviyeye kadar yukseltilir; seviye arttikca bina buyur, kanat/kule/bayrak eklenir.
