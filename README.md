@@ -22,7 +22,8 @@ Ana menü → Online → "Yeni oda" ile kod al, arkadaşın aynı kodla "Odaya k
 - `gfx.js`: ışık, gökyüzü ve görüntü efektleri
 - `kr4.js`: bina, karakter ve hayvan kütüphanesi
 - `world4.js`: arazi, çimen, su, sis
-- `assets4.js`: modeller ve dokular (~9 MB), `sounds.js`: ses efektleri
+- `game5.js`: üretim zincirleri, halk sınıfları, nehir, yeni birlik ve olaylar
+- `assets4.js` … `assets7.js`: modeller ve dokular (~11 MB), `sounds.js`: ses efektleri
 - `three.min.js`: Three.js r128
 
 ## Emeği geçenler

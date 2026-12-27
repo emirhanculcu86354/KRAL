@@ -341,6 +341,7 @@ body.menu #banner{display:none}
   </div>
   <div class="hrow sm">
     <div class="pill" id="c-pop"><span class="ic">👥</span><div><b>0 / 0</b><small>nüfus</small></div></div>
+    <button class="pill" id="c-goods" style="display:none" title="Mallar ve Halk"></button>
     <div class="pill" id="c-army"><span class="ic">⚔️</span><div><b>0 / 6</b><small>ordu</small></div></div>
     <div class="pill" id="c-happy"><span class="ic">🙂</span><div><b>60</b><small>refah</small></div></div>
     <div class="pill" id="clock"><div><b id="clk">Gün 1</b><span id="raid">Baskın: —</span></div></div>
@@ -394,6 +395,7 @@ body.menu #banner{display:none}
   <div class="panel box wide">
     <div class="tabs">
       <button class="btn on" data-tab="tech">🔬 Araştırma</button>
+      <button class="btn" data-tab="econ">📦 Mallar ve Halk</button>
       <button class="btn" data-tab="trade">⚖️ Pazar takası</button>
       <button class="btn" data-tab="happy">👑 Refah</button>
       <button class="btn" data-tab="dip">🤝 Diplomasi</button>
@@ -424,17 +426,17 @@ body.menu #banner{display:none}
       <button class="mbtn" id="helpBtn"><span>❔</span>Nasıl oynanır</button>
       <button class="mbtn" id="aboutBtn"><span>ℹ️</span>Hakkında</button>
     </div>
-    <div class="mm-foot">Sürüm 4.0 · Üç boyutlu şehir kurma ve savunma oyunu</div>
+    <div class="mm-foot">Sürüm 5.0 · Üç boyutlu şehir kurma ve savunma oyunu</div>
   </div>
   <div class="news panel">
-    <b>✨ Sürüm 4.0 · Yeni Çağ</b>
+    <b>✨ Sürüm 5.0 · Zanaat ve Nehir</b>
     <ul>
-      <li>Bütün binalar, insanlar, hayvanlar ve ağaçlar Blender'da bu oyun için baştan modellendi: 34 yapı, 5 seviye, 4 çağ</li>
-      <li>Yeni ışık motoru: gün doğumu, gece pencereleri, bulut gölgeleri, ışık huzmeleri</li>
-      <li>Rüzgârda sallanan çimen ve yapraklar, dalgalı göl, mevsime göre değişen orman</li>
-      <li>Yeni ordu, iskeletler, orklar, atlı şövalyeler ve dev ejderha</li>
-      <li>👑 Yeni: şehrinin sokaklarında kral olarak yürü (G tuşu)</li>
-      <li>Menülerde binaların canlı 3B resimleri</li>
+      <li>🏭 Üretim zincirleri: kereste, taş blok, bira, yün, kumaş ve silah</li>
+      <li>🏘️ Evler sınıf atlar: Köylü, Zanaatkâr, Tüccar, Soylu</li>
+      <li>🌉 Üç yeni harita: Nehir Vadisi, Karlı Geçit, Çöl Vahası</li>
+      <li>🏛️ 11 yeni yapı: manastır, adliye, su değirmeni, köprü ve daha fazlası</li>
+      <li>🎯 Yeni birlikler: Arbaletli, Keşifçi, Kraliyet Muhafızı</li>
+      <li>👑 Lord'dan İmparator'a unvanlar, yeni olaylar ve kadim bosslar</li>
     </ul>
   </div>
 </div>
@@ -519,6 +521,7 @@ body.menu #banner{display:none}
       <button class="dcard" data-m="sc_gold"><b>💰 Altına Hücum</b>20 dakikada 3000 altın biriktir</button>
       <button class="dcard" data-m="sc_dragon"><b>🐉 Ejderha Avcısı</b>3 ejderhayı yere indir</button>
       <button class="dcard" data-m="sc_winter"><b>❄️ Uzun Kış</b>2 sert kışı en az 12 kişiyle atlat</button>
+      <button class="dcard" data-m="sc_bridge"><b>🌉 Köprübaşı</b>Nehrin güneyinden gelen 7 dalgayı durdur</button>
     </div>
     <p style="margin:14px 0 6px">Harita türü <span style="color:var(--mut);font-size:12px">(senaryolarda Çayır kullanılır)</span></p>
     <div class="diffcards" id="mapRow">
@@ -526,6 +529,9 @@ body.menu #banner{display:none}
       <button class="dcard" data-map="forest"><b>🌲 Sık Orman</b>Bol odun, dar alan</button>
       <button class="dcard" data-map="highland"><b>⛰️ Dağlık</b>Bol taş ve altın, az odun</button>
       <button class="dcard" data-map="plains"><b>🌾 Ova</b>Geniş alan, kıt kaynak</button>
+      <button class="dcard" data-map="river"><b>🌉 Nehir Vadisi</b>Düşman köprü ve geçitlerden gelir</button>
+      <button class="dcard" data-map="snow"><b>🏔️ Karlı Geçit</b>Yılın yarısı kış, bol maden</button>
+      <button class="dcard" data-map="desert"><b>🌴 Çöl Vahası</b>Tarlayı suyun yanına kur, bol altın</button>
     </div>
     <p style="margin:14px 0 6px">Harita tohumu <span style="color:var(--mut);font-size:12px">(isteğe bağlı · aynı sayı aynı harita)</span></p>
     <input class="txt" id="seedIn" placeholder="Boş bırak: rastgele harita" inputmode="numeric" maxlength="12">
@@ -552,7 +558,7 @@ body.menu #banner{display:none}
   <div class="panel box" style="text-align:center">
     <svg class="logo" style="width:84px;height:84px"><use href="#logoSym"/></svg>
     <h2 style="margin-top:6px">Kingdom</h2>
-    <p>Sürüm 4.0 — üç boyutlu şehir kurma ve savunma oyunu.<br>Three.js ile yapıldı. Müzik tarayıcıda üretilir.</p>
+    <p>Sürüm 5.0 — üç boyutlu şehir kurma ve savunma oyunu.<br>Three.js ile yapıldı. Müzik tarayıcıda üretilir.</p>
     <p style="font-size:12.5px">Bütün 3B modeller, dokular ve animasyonlar bu oyun için baştan yapıldı (Blender + Python). Ses efektleri: <b>Kenney.nl</b> (CC0).</p>
     <p>🏆 Başarımlar: <b id="abAch"></b></p>
     <div class="btns" style="justify-content:center"><button class="btn brass" id="aboutClose">Tamam</button></div>
@@ -617,6 +623,9 @@ body.menu #banner{display:none}
 <script src="three.min.js"></script>
 <script>window.THREE||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"><\/script>')</script>
 <script src="assets4.js"></script>
+<script src="assets5.js"></script>
+<script src="assets6.js"></script>
+<script src="assets7.js"></script>
 <script src="sounds.js"></script>
 <script src="gfx.js"></script>
 <script src="kr4.js"></script>
@@ -1065,22 +1074,24 @@ var campLight=null, flames=[], birds=[], puffs=[], dayF=1;
 var forestPts=[], forestMeshes=[], decorMeshes=[];
 var groundMesh=null, groundGeo=null, forestCones=[], forestVals=[], stars=null, precip=null, pPos=null, pMat=null;
 const LAKE={x:47,z:21,r:14};
-const inLake=(x,z,m)=>Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+(m||0);
+/* nehir (yalnız Nehir Vadisi): z = A + B·sin(x·K+1.3) */
+var RV={on:false,A:22,B:5,K:.055,W:3,f:x=>22+5*Math.sin(Math.min(x,47)*.055+1.3),fords:[-31,13],d:(x,z)=>RV.on&&x<50?Math.abs(z-RV.f(x)):99,bridges:[]};
+const inLake=(x,z,m)=>Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+(m||0)||(RV.on&&RV.d(x,z)<RV.W+.6+(m||0));
 /* ---- engebeli arazi: karo köşe yükseklikleri (CH) ---- */
 var MAPK='meadow';
 const CN=N+1, CH=new Float32Array(CN*CN), CLK=new Uint8Array(CN*CN);
-const MAPAMP={meadow:2.6,forest:3.0,highland:6.0,plains:.6};
+const MAPAMP={river:2.2,snow:5.2,desert:2.4,meadow:2.6,forest:3.0,highland:6.0,plains:.6};
 const sstep=(a,b,x)=>{ const t=clamp((x-a)/(b-a),0,1); return t*t*(3-2*t); };
 function terrainRaw(x,z,ph,A,map){
   let n=.5*Math.sin(x*.105+ph[0])*Math.cos(z*.09+ph[1])+.3*Math.sin((x*.62+z*.78)*.16+ph[2])+.2*Math.sin(x*.27+ph[3])*Math.sin(z*.24+ph[4]);
-  if(map==='highland'){ const rg=1-Math.abs(Math.sin(x*.07+ph[5])*Math.cos(z*.06+ph[1])); n+=.9*rg*rg-.35; }
+  if(map==='highland'||map==='snow'){ const rg=1-Math.abs(Math.sin(x*.07+ph[5])*Math.cos(z*.06+ph[1])); n+=.9*rg*rg-.35; }
   let h=A*(.5+.5*n); const dc=Math.hypot(x,z); h*=sstep(9,25,dc);
-  const ld=Math.hypot(x-LAKE.x,z-LAKE.z); h*=sstep(LAKE.r+1.5,LAKE.r+9,ld);
+  const ld=Math.hypot(x-LAKE.x,z-LAKE.z); h*=sstep(LAKE.r+1.5,LAKE.r+9,ld); if(RV.on) h*=sstep(5,14,RV.d(x,z));
   return Math.max(0,h);
 }
 function genTerrain(){
   const r=mulberry32((S.seed||1)+777), ph=[0,0,0,0,0,0].map(()=>r()*6.283), A=MAPAMP[S.map||'meadow']||1.6;
-  CLK.fill(0); MAPK=S.map||'meadow';
+  CLK.fill(0); MAPK=S.map||'meadow'; if(window.mapSetup) mapSetup();
   for(let a=0;a<CN;a++) for(let c=0;c<CN;c++){ const x=(a-N/2)*T, z=(c-N/2)*T; let h=terrainRaw(x,z,ph,A,S.map);
     const ld=Math.hypot(x-LAKE.x,z-LAKE.z); if(ld<LAKE.r+2.5){ const k2=clamp((LAKE.r+2.5-ld)/3.5,0,1); h=h*(1-k2)-2.2*k2; }
     CH[a*CN+c]=h; }
@@ -1088,8 +1099,10 @@ function genTerrain(){
 function chAt(x,z){ const fx=clamp(x/T+N/2,0,N), fz=clamp(z/T+N/2,0,N), a=Math.min(N-1,Math.floor(fx)), c=Math.min(N-1,Math.floor(fz)), u=fx-a, v=fz-c;
   const h00=CH[a*CN+c], h10=CH[(a+1)*CN+c], h01=CH[a*CN+c+1], h11=CH[(a+1)*CN+c+1];
   return (h00*(1-u)+h10*u)*(1-v)+(h01*(1-u)+h11*u)*v; }
-function gOff(x,z){ return Math.max(0,hgt(x,z)); }
-function hgt(x,z){
+function gOff(x,z){ if(RV.on&&RV.d(x,z)<5.4){ for(const b of RV.bridges) if(Math.abs(x-b.cx)<1&&b.prog>=1){ const q=(z-b.cz)/5.2; if(q>-1&&q<1) return .34*(1-q*q)+.01; } return Math.max(-.62,hgt(x,z)); } return Math.max(0,hgt(x,z)); }
+function rvCarve(h,x,z){ const d=RV.d(x,z); if(d>4.9) return h; let k=clamp((4.9-d)/2.4,0,1); k=k*k*(3-2*k); let bed=-1.7; for(const fx of RV.fords){ const q=Math.abs(x-fx); if(q<4) bed=Math.max(bed,-.66-sstep(2,4,q)*1.04); } return h*(1-k)+bed*k; }
+function hgt(x,z){ return RV.on?rvCarve(hgtB(x,z),x,z):hgtB(x,z); }
+function hgtB(x,z){
   const d=Math.max(Math.abs(x),Math.abs(z));
   if(d<=HALF) return chAt(x,z);
   const k=clamp((d-HALF)/12,0,1); return chAt(x,z)*(1-k)+hgtOut(x,z)*k;
@@ -1105,7 +1118,7 @@ function hgt0(x,z,d,e){
   const k=Math.min(1,e/25);
   let h=k*(1.1+.9*Math.sin(x*.045+1)*Math.cos(z*.04)+.5*Math.sin(x*.12)*Math.cos(z*.1));
   if(d>150) h+=(d-150)*.35;
-  if(MAPK==='highland') h*=1.9; else if(MAPK==='plains') h*=.6;
+  if(MAPK==='highland'||MAPK==='snow') h*=1.9; else if(MAPK==='desert') h*=.8; else if(MAPK==='plains') h*=.6;
   return h;
 }
 function buildForest(rnd){
@@ -1174,12 +1187,12 @@ function buildForest(rnd){
 /* harita türüne göre zemin rengi, yükseklik ve manzara */
 const GPAL={meadow:[.27,.42,.34],forest:[.29,.46,.27],highland:[.22,.3,.36],plains:[.21,.45,.4]};
 let mapDecor=[], gridLines=null;
-const GTONE={meadow:[1,1,1,.55],forest:[.80,.92,.74,.12],highland:[.90,.88,.86,.45],plains:[1.10,1.03,.80,1]};
+const GTONE={river:[1.0,1.02,.94,.35],snow:[.86,.92,.92,.3],desert:[1.12,.98,.72,.9],meadow:[1,1,1,.55],forest:[.80,.92,.74,.12],highland:[.90,.88,.86,.45],plains:[1.10,1.03,.80,1]};
 let hDirty=true;
 function rebuildGround(){
   if(!groundGeo) return; const pos=groundGeo.attributes.position;
   for(let i=0;i<pos.count;i++) pos.setY(i,hgt(pos.getX(i),pos.getZ(i)));
-  pos.needsUpdate=true; groundGeo.computeVertexNormals(); hDirty=true; { const t=GTONE[S.map]||GTONE.meadow; W4.u.uMapT.value.set(t[0],t[1],t[2],t[3]); }
+  pos.needsUpdate=true; groundGeo.computeVertexNormals(); hDirty=true; { W4.u.uRiv.value.set(RV.on?1:0,RV.A,RV.B,RV.K); W4.u.uDes.value=S.map==='desert'?1:0; const t=GTONE[S.map]||GTONE.meadow; W4.u.uMapT.value.set(t[0],t[1],t[2],t[3]); }
   rebuildGrid(); roadDirty=true; buildMapDecor();
   if(window.KR&&KR.ready) buildForestKR();
 }
@@ -1195,9 +1208,9 @@ function forestDensity(){}
 function buildMapDecor(){
   mapDecor.forEach(m=>scene.remove(m)); mapDecor=[]; if(!(window.KR&&KR.ready)) return;
   const r=mulberry32((S.seed||1)+31337), mp=S.map||'meadow';
-  const mt=(cnt,s0,s1,d0,d1,hill)=>{ for(let k=0;k<cnt;k++){ const a=(k+r()*.8)/cnt*6.283, d=HALF+d0+r()*(d1-d0), x=Math.cos(a)*d, z=Math.sin(a)*d, sc=s0+r()*(s1-s0); if(!hill&&(CAMP_POS.some(c=>Math.hypot(c.x-x,c.z-z)<sc+9)||KD.some(c=>Math.hypot(c.x-x,c.z-z)<sc+12)||Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+sc)) continue; const o=KR.mountain(Math.floor(r()*(hill?2:4)),sc,x,hgt(x,z)-(hill?1.4:sc*.05),z,r()*6.28,hill); o.scale.y*=.8+r()*.35; scene.add(o); mapDecor.push(o); } };
+  const mt=(cnt,s0,s1,d0,d1,hill)=>{ for(let k=0;k<cnt;k++){ const a=(k+r()*.8)/cnt*6.283, d=HALF+d0+r()*(d1-d0), x=Math.cos(a)*d, z=Math.sin(a)*d, sc=s0+r()*(s1-s0); if(RV.on&&x<50&&RV.d(x,z)<sc*.9+4) continue; if(!hill&&(CAMP_POS.some(c=>Math.hypot(c.x-x,c.z-z)<sc+9)||KD.some(c=>Math.hypot(c.x-x,c.z-z)<sc+12)||Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+sc)) continue; const o=KR.mountain(Math.floor(r()*(hill?2:4)),sc,x,hgt(x,z)-(hill?1.4:sc*.05),z,r()*6.28,hill); o.scale.y*=.8+r()*.35; scene.add(o); mapDecor.push(o); } };
   mt(26,48,86,135,200);
-  if(mp==='highland'){ mt(30,16,30,26,70); mt(14,26,44,75,110); } else if(mp==='meadow') mt(7,16,26,70,110); else if(mp==='forest') mt(6,16,24,80,115);
+  if(mp==='highland'||mp==='snow'){ mt(30,16,30,26,70); mt(14,26,44,75,110); } else if(mp==='meadow'||mp==='river') mt(7,16,26,70,110); else if(mp==='forest') mt(6,16,24,80,115);
 }
 /* toprak yollar: tek parça, araziye yapışık doku */
 let roadDirty=true, roadMesh=null, roadCv=null, roadTex=null;
@@ -1222,10 +1235,10 @@ function paintRoads(){
 function buildForestKR(){
   if(!(window.KR&&KR.ready)||!forestPts.length) return;
   forestMeshes.forEach(m=>{ scene.remove(m); m.traverse(o=>{ if(o.isInstancedMesh&&o.userData.sp){ o.geometry.dispose(); o.dispose&&o.dispose(); } }); }); forestCones=[]; forestMeshes=[]; const mp=(typeof S!=='undefined'&&S&&S.map)||'meadow';
-  const fr={plains:.32,meadow:.78,highland:.55,forest:1}[mp]*(KR.low?.55:1), g=KR.forest(forestPts.slice(0,Math.floor(forestPts.length*fr)),hgt,mp); scene.add(g); forestMeshes=[g];
+  const fr=({plains:.32,meadow:.78,highland:.55,forest:1,river:.72,snow:.7,desert:.07}[mp]||.7)*(KR.low?.55:1), g=KR.forest(forestPts.slice(0,Math.floor(forestPts.length*fr)).filter(p=>!RV.on||RV.d(p[0],p[1])>7),hgt,mp); scene.add(g); forestMeshes=[g];
   const r=mulberry32(4242); decorMeshes.forEach(m=>scene.remove(m)); decorMeshes=[];
-  for(let k=0;k<90;k++){ const a=r()*6.283, d=HALF+1.5+r()*26, x=Math.cos(a)*d, z=Math.sin(a)*d; if(Math.max(Math.abs(x),Math.abs(z))<HALF+1||Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+2) continue; const o=KR.decor(r); if(!o) continue; o.position.set(x,hgt(x,z)-.03,z); scene.add(o); decorMeshes.push(o); }
-  for(let k=0;k<34;k++){ const a=r()*6.283, d=HALF+8+r()*70, x=Math.cos(a)*d, z=Math.sin(a)*d; if(CAMP_POS.some(c=>Math.hypot(c.x-x,c.z-z)<12)||Math.hypot(x-LAKE.x,z-LAKE.z)<LAKE.r+5) continue; const o=KR.part('rock|'+(k%5)); o.scale.setScalar(2.2+r()*3.6); o.rotation.y=r()*6; o.position.set(x,hgt(x,z)-.35,z); o.castShadow=false; scene.add(o); decorMeshes.push(o); }
+  for(let k=0;k<90;k++){ const a=r()*6.283, d=HALF+1.5+r()*26, x=Math.cos(a)*d, z=Math.sin(a)*d; if(Math.max(Math.abs(x),Math.abs(z))<HALF+1||inLake(x,z,3)) continue; const o=KR.decor(r); if(!o) continue; o.position.set(x,hgt(x,z)-.03,z); scene.add(o); decorMeshes.push(o); }
+  for(let k=0;k<34;k++){ const a=r()*6.283, d=HALF+8+r()*70, x=Math.cos(a)*d, z=Math.sin(a)*d; if(CAMP_POS.some(c=>Math.hypot(c.x-x,c.z-z)<12)||inLake(x,z,5)) continue; const o=KR.part('rock|'+(k%5)); o.scale.setScalar(2.2+r()*3.6); o.rotation.y=r()*6; o.position.set(x,hgt(x,z)-.35,z); o.castShadow=false; scene.add(o); decorMeshes.push(o); }
 }
 /* ---------- ızgara, hayalet, ağaç/kaya ---------- */
 const gridHelper = new THREE.GridHelper(N*T, N, 0xffffff, 0xffffff); gridHelper.material.visible=false;
@@ -1264,7 +1277,7 @@ function addNode(kind,i,j,r){
 }
 function genNodes(){
   const r = mulberry32(S.seed||20240607), cf=[], cr=[];
-  const MP={meadow:[20,9,.02,1.05,5],forest:[40,6,.14,1.5,3],highland:[10,24,.012,.85,9],plains:[9,5,.005,.8,3]}[S.map||'meadow']||[20,9,.02,1.05,5];
+  const MP={meadow:[20,9,.02,1.05,5],forest:[40,6,.14,1.5,3],highland:[10,24,.012,.85,9],plains:[9,5,.005,.8,3],river:[20,9,.02,1.0,5],snow:[24,18,.015,1.05,8],desert:[7,17,.008,.8,8]}[S.map||'meadow']||[20,9,.02,1.05,5];
   for(let k=0;k<MP[0];k++) cf.push({i:3+r()*(N-6), j:3+r()*(N-6), r:(2.6+r()*3.6)*MP[3]});
   for(let k=0;k<MP[1];k++)  cr.push({i:3+r()*(N-6), j:3+r()*(N-6), r:1.9+r()*2});
   for(let i=1;i<N-1;i++) for(let j=1;j<N-1;j++){
@@ -1285,7 +1298,7 @@ const ORE_MAT=new THREE.MeshStandardMaterial({color:new THREE.Color(0xe8b53a).co
 function oreLook(g){ g.traverse(o=>{ if(o.isMesh){ o.material=ORE_MAT; } }); const sp=new THREE.Mesh(GI,new THREE.MeshBasicMaterial({color:0xfff3a0})); sp.scale.setScalar(.06); sp.position.set(.25,.75,.2); g.add(sp); }
 function plantTree(i,j){
   if(i<1||j<1||i>N-2||j>N-2||occ[i][j]) { beep(160,.12,'square',.04); return toast('Buraya ağaç dikilemez.','bad'); }
-  const p=tileToWorld(i,j); if(Math.hypot(p.x-LAKE.x,p.z-LAKE.z)<LAKE.r+1.5) return;
+  const p=tileToWorld(i,j); if(inLake(p.x,p.z,1.5)) return;
   if(!canAfford({wood:5,food:5})) return toast('Ağaç dikmek için 🪵5 🌾5 gerekir.','bad');
   pay({wood:5,food:5}); addNode('tree',i,j,Math.random); (S.planted=S.planted||[]).push([i,j]);
   burst(p.x,.4,p.z,[0x5a9a45,0x3f7d3a,0x8bc34a],8,2.5,.15,.7); sfx('build0',.3)||beep(500,.08,'triangle',.04,700); refreshUI();
@@ -1355,14 +1368,14 @@ function fowTick(dt){
   if(!S||!S._fog) return; FOW.mesh.visible=fowOn(); if(!fowOn()){ for(const e of enemies) if(e.fogHid){ e.fogHid=false; e.mesh.visible=true; } return; }
   FOW.t-=dt; if(FOW.t>0) return; FOW.t=.35; let ch=false;
   for(const b of blds){ if(b.prog<1&&b.type!=='hall') continue; const r=b.type==='tower'?18:b.type==='castle'?20:b.type==='hall'?16:b.type==='magetower'?16:b.s*T*.5+6; if(!b._fr||b._fr<r){ b._fr=r; ch=fowReveal(b.cx,b.cz,r)||ch; } }
-  for(const u of soldiers) ch=fowReveal(u.mesh.position.x,u.mesh.position.z,u.kind==='knight'||u.kind==='hero'?11:9)||ch;
+  for(const u of soldiers) ch=fowReveal(u.mesh.position.x,u.mesh.position.z,u.kind==='scout'?17:u.kind==='knight'||u.kind==='hero'?11:9)||ch;
   for(const v of villagers) if(!v.hidden) ch=fowReveal(v.mesh.position.x,v.mesh.position.z,5)||ch;
   if(ch) FOW.tex.needsUpdate=true;
   for(const e of enemies){ const sn=e.fly||fowSeen(e.mesh.position.x,e.mesh.position.z); if(sn===!!e.fogHid){ e.fogHid=!sn; e.mesh.visible=sn; } }
 }
 function startNew(){
   LOG.length=0;
-  clearWorld(); S=freshState(); S.diff=diffSel; S.mode=modeSel; S.map=(modeSel.startsWith('sc_')||campCh!=null)?'meadow':mapSel; S.nextWave=[600,420,300][diffSel]; if(seedSel) S.seed=seedSel; genTerrain(); rebuildGround(); if(S.mode==='peace') S.nextWave=1e9; if(S.mode==='sandbox'){ S.res={wood:99999,stone:99999,food:99999,gold:99999}; S.era=3; } if(S.mode.startsWith('sc_')) setupScenarioPre(); recolorRoads(); genNodes();
+  clearWorld(); S=freshState(); S.diff=diffSel; S.mode=modeSel; S.map=modeSel==='sc_bridge'?'river':(modeSel.startsWith('sc_')||campCh!=null)?'meadow':mapSel; S.nextWave=[600,420,300][diffSel]; if(seedSel) S.seed=seedSel; genTerrain(); rebuildGround(); if(S.mode==='peace') S.nextWave=1e9; if(S.mode==='sandbox'){ S.res={wood:99999,stone:99999,food:99999,gold:99999}; S.era=3; } if(S.mode.startsWith('sc_')) setupScenarioPre(); recolorRoads(); genNodes();
   placeBuilding('hall', N/2-1, N/2-1, 0, true); S.fogG=''; fowInit();
   startingArmy(); syncVillagers(); updateRallyFlag(); initCamps(); S.poi=null; initPOI(); if(S.mode.startsWith('sc_')) setupScenarioPost();
   cam.x=0; cam.z=0; cam.dist=46; cam.yaw=.8; cam.pitch=.85;
@@ -1386,25 +1399,26 @@ function canAfford(c){ for(const k in c) if(S.res[k] < c[k]) return false; retur
 function pay(c){ for(const k in c) S.res[k]-=c[k]; }
 function anchorFor(type,i,j){ return {i:i-Math.floor((B[type].s-1)/2), j:j-Math.floor((B[type].s-1)/2)}; }
 function canPlace(type,i,j){
+  if(type==='bridge') return bridgeOk(i,j);
   const s=B[type].s;
   let shore=false;
   for(let a=i;a<i+s;a++) for(let c=j;c<j+s;c++){
     if(a<1||c<1||a>N-2||c>N-2) return false;
     if(occ[a][c]) return false;
-    const p=tileToWorld(a,c), ld=Math.hypot(p.x-LAKE.x,p.z-LAKE.z); if(ld<LAKE.r+1.5) return false; if(ld<LAKE.r+4.6) shore=true;
+    const p=tileToWorld(a,c), ld=Math.hypot(p.x-LAKE.x,p.z-LAKE.z); if(inLake(p.x,p.z,1.5)) return false; if(ld<LAKE.r+4.6) shore=true;
   }
-  if(type==='harbor'&&!shore) return false;
+  if(type==='harbor'&&!shore) return false; if(type==='watermill'){ const p=centerOf(type,i,j); if(!inLake(p.x,p.z,5)) return false; }
   if(slopeOf(type,i,j)>(B[type].s>=2?2.6:1.9)) return false;
   return true;
 }
 function centerOf(type,i,j){
-  const s=B[type].s, p=tileToWorld(i,j); p.x+=(s-1)*T/2; p.z+=(s-1)*T/2; p.y=padY(type,i,j); return p;
+  const s=B[type].s, p=tileToWorld(i,j); p.x+=(s-1)*T/2; p.z+=(s-1)*T/2; if(type==='bridge'){ p.z=RV.f(p.x); p.y=0; return p; } p.y=padY(type,i,j); return p;
 }
 const NOPAD={wall:1,trap:1,moat:1,garden:1,lamp:1,banner:1};
 function padY(type,i,j){ const s=B[type].s; let lk=0,ls=0,sum=0,n=0,mx=-99,mn=99; for(let a=i;a<=i+s;a++) for(let c=j;c<=j+s;c++){ if(a<0||c<0||a>N||c>N) continue; const h=CH[a*CN+c]; sum+=h; n++; mx=Math.max(mx,h); mn=Math.min(mn,h); if(CLK[a*CN+c]){ lk++; ls+=h; } }
   if(NOPAD[type]) return n?sum/n:0; return lk?ls/lk:(n?sum/n:0); }
 function slopeOf(type,i,j){ const s=B[type].s; let mx=-99,mn=99; for(let a=i;a<=i+s;a++) for(let c=j;c<=j+s;c++){ if(a<0||c<0||a>N||c>N) continue; const h=CH[a*CN+c]; mx=Math.max(mx,h); mn=Math.min(mn,h); } return mx-mn; }
-function flattenPad(b){ if(NOPAD[b.type]) return; const ch=[]; for(let a=b.i;a<=b.i+b.s;a++) for(let c=b.j;c<=b.j+b.s;c++){ if(a<0||c<0||a>N||c>N) continue; const k=a*CN+c; if(!CLK[k]){ CH[k]=b.y; CLK[k]=1; ch.push([a,c]); } }
+function flattenPad(b){ if(NOPAD[b.type]||b.type==='bridge') return; const ch=[]; for(let a=b.i;a<=b.i+b.s;a++) for(let c=b.j;c<=b.j+b.s;c++){ if(a<0||c<0||a>N||c>N) continue; const k=a*CN+c; if(!CLK[k]){ CH[k]=b.y; CLK[k]=1; ch.push([a,c]); } }
   if(ch.length){ syncCorners(ch); for(let a=b.i-2;a<=b.i+b.s+1;a++) for(let c=b.j-2;c<=b.j+b.s+1;c++){ const o=occ[a]&&occ[a][c]; if(o&&o.mesh&&o.kind!=='bld'&&o.kind!=='road'){ o.mesh.position.y=hgt(o.mesh.position.x,o.mesh.position.z)-.05; if(o.mesh.userData.sync) o.mesh.userData.sync(); } } } }
 let b0h=2, placeRot=0, buildRot=0, lastBuilt=null;
 function placeBuilding(type,i,j,tier,instant){
@@ -1487,7 +1501,7 @@ const cam={x:0,z:0,yaw:.8,pitch:.85,dist:46};
 const keys={};
 /* ---------- kral olarak şehirde yürü ---------- */
 let walk=null;
-function walkBlocked(x,z){ const t=worldTile(x,z); if(!t) return Math.max(Math.abs(x),Math.abs(z))>HALF+30||inLake(x,z,-.6); if(inLake(x,z,-.6)) return true; const o=occ[t.i][t.j]; if(!o) return false; if(o.kind==='bld') return !({farm:1,garden:1,lamp:1,banner:1,trap:1,gate:1,armycamp:1}[o.b.type]); if(o.kind==='rock'||o.kind==='ore'){ const m=o.mesh.position; return Math.hypot(m.x-x,m.z-z)<.75; } if(o.kind==='tree'){ const m=o.mesh.position; return Math.hypot(m.x-x,m.z-z)<.3; } return false; }
+function walkBlocked(x,z){ if(RV.on&&RV.d(x,z)<5.2){ if(RV.bridges.some(b=>b.prog>=1&&Math.abs(x-b.cx)<.72&&Math.abs(z-b.cz)<5.6)) return false; if(RV.fords.some(f=>Math.abs(x-f)<2.4)) return false; } const t=worldTile(x,z); if(!t) return Math.max(Math.abs(x),Math.abs(z))>HALF+30||inLake(x,z,-.6); if(inLake(x,z,-.6)) return true; const o=occ[t.i][t.j]; if(!o) return false; if(o.kind==='bld') return !({farm:1,garden:1,lamp:1,banner:1,trap:1,gate:1,armycamp:1}[o.b.type]); if(o.kind==='rock'||o.kind==='ore'){ const m=o.mesh.position; return Math.hypot(m.x-x,m.z-z)<.75; } if(o.kind==='tree'){ const m=o.mesh.position; return Math.hypot(m.x-x,m.z-z)<.3; } return false; }
 function walkToggle(on){
   if(on===undefined) on=!walk; if(!!walk===on) return; if(!on){ scene.remove(walk.m); Object.assign(cam,walk.sv); cam.x=walk.x; cam.z=walk.z; walk=null; $('walkHint').style.display='none'; return; }
   if(!started||!S||S.over||!KRU()) return; closeMenus(); setMode('select'); selected=null; const m=KR.char('hero',{scale:.62}); scene.add(m); let x=cam.x,z=cam.z; for(let r=0;r<40&&walkBlocked(x,z);r++){ const a=r*2.4; x=cam.x+Math.cos(a)*r*.35; z=cam.z+Math.sin(a)*r*.35; }
@@ -2090,11 +2104,12 @@ function fireArrow(b,e){
 }
 const UP=new THREE.Vector3(0,1,0), tmpV=new THREE.Vector3();
 function stepToward(u,tx,tz,spd,dt){
+  const px0=u.mesh.position.x, pz0=u.mesh.position.z, D0=Math.hypot(tx-px0,tz-pz0), wp=window.routeWater&&routeWater(u,px0,pz0,tx,tz); if(wp){ tx=wp[0]; tz=wp[1]; }
   const dx=tx-u.mesh.position.x, dz=tz-u.mesh.position.z, d=Math.hypot(dx,dz);
   if(u.stance&&onRoad(u.mesh.position.x,u.mesh.position.z)) spd*=1.3;
-  if(d>.01){ const s=Math.min(d,spd*dt); u.mesh.position.x+=dx/d*s; u.mesh.position.z+=dz/d*s; u.mesh.rotation.y=Math.atan2(dx,dz); }
+  if(d>.01){ const s=Math.min(d,spd*dt); u.mesh.position.x+=dx/d*s; u.mesh.position.z+=dz/d*s; u.mesh.rotation.y=Math.atan2(dx,dz); if(window.keepShore) keepShore(u,px0,pz0); }
   u.ph+=dt*9; u.mesh.position.y=(u.mesh.userData.gp?0:hgt(u.mesh.position.x,u.mesh.position.z))+(u.mesh.userData.ch?0:Math.abs(Math.sin(u.ph))*.1);
-  return d;
+  return wp?Math.max(D0,1):d;
 }
 function bossTick(dt){
   const lords=enemies.filter(e=>e.kind==='warlord'&&e.hp>0);
@@ -2142,7 +2157,7 @@ function updateUnits(dt){
       if(bd>reach+(s.onWall?3:0)) stepToward(s,te.mesh.position.x,te.mesh.position.z,s.spd*(s.form==='s'?1.1:1)*(s.hs||1),dt);
       else{
         s.mesh.rotation.y=Math.atan2(te.mesh.position.x-sx,te.mesh.position.z-sz); s.mesh.position.y=0;
-        if(s.range){ if(s.cd<=0){ if(s.kind==='catapult'){ te.lastHit=s; fireBoulder(sx,sz,te,dm*1.4); s.cd=3.2; } else if(s.kind==='mage'){ te.lastHit=s; zap(sx,1.6,sz,te,dm*1.6,2); s.cd=1.6; } else { te.lastHit=s; fireArrowAt(sx,s.onWall?2.4:1.1,sz,te,dm*1.5*cmul('rng',te.cls)*(s.form==='l'?1.15:1)*(s.onWall?1.25:1)); s.cd=1.1; } } }
+        if(s.range){ if(s.cd<=0){ if(s.kind==='catapult'){ te.lastHit=s; fireBoulder(sx,sz,te,dm*1.4); s.cd=3.2; } else if(s.kind==='mage'){ te.lastHit=s; zap(sx,1.6,sz,te,dm*1.6,2); s.cd=1.6; } else { te.lastHit=s; fireArrowAt(sx,s.onWall?2.4:1.1,sz,te,dm*(s.kind==='xbow'?2.2:1.5)*(s.kind==='xbow'&&te.big?1.35:1)*cmul('rng',te.cls)*(s.form==='l'?1.15:1)*(s.onWall?1.25:1)); s.cd=s.kind==='xbow'?2:1.1; } } }
         else { te.hp-=dm*dt*cmul(s.cls,te.cls); te.lastHit=s; fought=true; }
       }
     } else if(stance==='r'){
@@ -2157,7 +2172,7 @@ function updateUnits(dt){
   if(fought&&performance.now()-lastHitT>240){ lastHitT=performance.now(); sfxHit(); }
   /* surlar: okçular surun üstünde */
   { const wl=blds.filter(b=>b.prog>=1&&(b.type==='wall'||b.type==='gate'||b.type==='tower'));
-    for(const s of soldiers){ let on=false; if(s.range&&s.kind==='archer'){ const sx=s.mesh.position.x, sz=s.mesh.position.z; for(const b of wl){ if(Math.abs(b.cx-sx)<1.5&&Math.abs(b.cz-sz)<1.5){ on=true; break; } } }
+    for(const s of soldiers){ let on=false; if(s.range&&(s.kind==='archer'||s.kind==='xbow')){ const sx=s.mesh.position.x, sz=s.mesh.position.z; for(const b of wl){ if(Math.abs(b.cx-sx)<1.5&&Math.abs(b.cz-sz)<1.5){ on=true; break; } } }
       if(on!==!!s.onWall){ s.onWall=on; const ch=s.mesh.userData.ch; if(ch&&ch.body) ch.body.position.y=on?1.25:0; } } }
   /* tuzaklar ve hendekler */
   for(const e of enemies){ if(e.slowT>0) e.slowT-=dt; e.inMoat=false; if(e.fly) continue; const t=worldTile(e.mesh.position.x,e.mesh.position.z), o=t&&occ[t.i]&&occ[t.i][t.j]; if(o&&o.kind==='bld'&&o.b.prog>=1){ if(o.b.type==='moat') e.inMoat=true; else if(o.b.type==='trap'&&e._trp!==o.b.id){ e._trp=o.b.id; const b=o.b; e.hp-=60+S.wave*5; e.slowT=3; b.charges=(b.charges===undefined?B.trap.charges:b.charges)-1; burst(e.mesh.position.x,.5,e.mesh.position.z,[0x7a1010,0x6b4423,0xd8c8a0],10,3,.14,.6); sfxAt&&sfxAt('crash',e.mesh.position.x,e.mesh.position.z,.3); floatText(e.mesh.position.x,1.8,e.mesh.position.z,'🪤','#ffb0a0'); if(b.charges<=0) b.hp=0; } } }
@@ -2203,6 +2218,7 @@ function updateUnits(dt){
   for(const b of blds){
     if(b.prog<1||b.upT>0){ if(!b.pbar){ b.pbar=makePBar(Math.max(1.6,b.s*T*.9)); scene.add(b.pbar); } const r=b.prog<1?b.prog:1-b.upT/(b.upTot||1); b.pbar.position.set(b.cx,(b.h||HEIGHTS[b.type]||2)*(b.prog<1?Math.max(.3,b.prog):1)+1.25+(b.mesh.position.y||0),b.cz); b.pbar.quaternion.copy(camera.quaternion); const rr=clamp(r,0,1); b.pbar.fg.scale.x=Math.max(.001,rr); b.pbar.fg.position.x=-(1-rr)*b.pbar.w/2; b.pbar.fg.material.color.setHex(b.prog<1?0xf5c542:0x5ab0ff); }
     else if(b.pbar){ scene.remove(b.pbar); b.pbar=null; }
+    if(b.bar&&b.hp>=b.maxhp){ scene.remove(b.bar); b.bar=null; }
     if(b.hp<b.maxhp){ if(!b.bar){b.bar=makeBar(b.s*T*.8); b.bar.visible=true; scene.add(b.bar);} b.bar.position.set(b.cx,(b.h||HEIGHTS[b.type])+.8+(b.y||0),b.cz); b.bar.quaternion.copy(camera.quaternion); setBar(b.bar,b.hp/b.maxhp); }
   }
 }
@@ -2293,7 +2309,7 @@ function updateDragon(e,dt){
 /* ---------- göl ---------- */
 let lakeMesh=null, lakeMat=null;
 function buildLake(){
-  lakeMesh=W4.water(LAKE.r+3.4); lakeMesh.position.set(LAKE.x,-.42,LAKE.z); scene.add(lakeMesh);
+  W4.riverMesh=W4.river(RV.f,-190,45,5.2); W4.riverMesh.position.y=-.42; W4.riverMesh.visible=false; scene.add(W4.riverMesh); lakeMesh=W4.water(LAKE.r+3.4); lakeMesh.position.set(LAKE.x,-.42,LAKE.z); scene.add(lakeMesh);
   if(window.KR&&KR.ready){
     const r=mulberry32(99);
     for(let k=0;k<14;k++){ const a=r()*6.283, d=LAKE.r-1.5-r()*3; const o=KR.get(r()<.5?'nature/lily_large':'nature/lily_small'); if(!o) continue; o.position.set(LAKE.x+Math.cos(a)*d,-.41,LAKE.z+Math.sin(a)*d); o.scale.setScalar(2+r()*1.5); o.rotation.y=r()*6; scene.add(o); }
@@ -2852,7 +2868,7 @@ const roadMat=new THREE.MeshStandardMaterial({color:new THREE.Color(0x8b7355).co
 function roadColor(){ return S.era>=2?0x8a867c:(S.era>=1?0x7f7a70:0x8b7355); }
 function recolorRoads(){ roadMat.color.setHex(roadColor()).convertSRGBToLinear(); roadDirty=true; }
 function placeRoad(i,j,free){
-  if(i<1||j<1||i>N-2||j>N-2||occ[i][j]) return false;
+  if(i<1||j<1||i>N-2||j>N-2||occ[i][j]) return false; { const p=tileToWorld(i,j); if(inLake(p.x,p.z,.6)) return false; }
   if(!free){ if(S.res.wood<3) return false; S.res.wood-=3; }
   const m=new THREE.Object3D();
   occ[i][j]={kind:'road',mesh:m}; roadN++; roadDirty=true; return true;
@@ -3067,7 +3083,7 @@ function calcHappiness(){
   const hs=blds.filter(b=>b.type==='house'&&b.prog>=1);
   if(hs.length) add('Yol bağlantısı',Math.round(8*hs.filter(h=>h.road).length/hs.length));
   add('Vergi',[10,0,-14][S.tax]);
-  { const L=S.laws; if(L.work===1) add('Uzun mesai',-8); if(L.work===2) add('Kısa mesai',8); if(L.ration===1) add('Yiyecek tayını',-6); if(L.ration===2) add('Şölenler',10); if(L.draft===1) add('Zorunlu askerlik',-6); if(L.martial===1) add('Sıkıyönetim',-10); }
+  { const L=S.laws; if(window.happyExtra) happyExtra(add); if(L.work===1) add('Uzun mesai',-8); if(L.work===2) add('Kısa mesai',8); if(L.ration===1) add('Yiyecek tayını',-6); if(L.ration===2) add('Şölenler',10); if(L.draft===1) add('Zorunlu askerlik',-6); if(L.martial===1) add('Sıkıyönetim',-10); }
   if(S.pop>=8&&armyN()>=Math.floor(S.pop/4)) add('Güvenli köy',4);
   if(raidNear()) add('Baskın korkusu',-8);
   if(S.time<S.plagueUntil) add('Salgın',-10);
@@ -3151,7 +3167,7 @@ function updateSeasons(dt){
     else if(se===2) w=r<.4?'clear':r<.8?'rain':'fog';
     else if(se===1) w=r<.75?'clear':r<.9?'rain':'fog';
     else w=r<.5?'clear':r<.85?'rain':'fog';
-    if(w!==S.weather){ S.weather=w; toast({rain:'🌧️ Yağmur başladı.',snow:'🌨️ Kar yağıyor.',fog:'🌫️ Yoğun sis çöktü.',clear:'☀️ Hava açıldı.'}[w]); }
+    if(S.map==='desert'&&(w==='rain'||w==='snow')) w='clear'; if(w!==S.weather){ S.weather=w; toast({rain:'🌧️ Yağmur başladı.',snow:'🌨️ Kar yağıyor.',fog:S.map==='desert'?'🌪️ Kum fırtınası başladı.':'🌫️ Yoğun sis çöktü.',clear:'☀️ Hava açıldı.'}[w]); }
   }
 }
 let leafPts=null, leafPos=null;
@@ -3371,12 +3387,12 @@ function houseLevel(b){ if(b.prog<1) return 1; const n=houseNeeds(b).filter(x=>x
   if(hl!==b.hl){ const up=b.hl&&hl>b.hl; b.hl=hl; houseDeco(b); if(up&&hl===3&&!S._hl3){ S._hl3=1; toast('🏡 İlk konak! İhtiyaçları karşılanan evler büyür: daha çok nüfus ve vergi.','good'); } } return hl; }
 function houseDeco(b){}
 function calcRates(){
-  const r={wood:0,stone:0,food:0,gold:0,iron:0}; let cap=6; const mills=blds.filter(x=>x.type==='mill'&&x.prog>=1);
+  const r={wood:0,stone:0,food:0,gold:0,iron:0}; let cap=6; const mills=blds.filter(x=>(x.type==='mill'||x.type==='watermill')&&x.prog>=1);
   for(const b of blds){
     if(b.prog<1) continue; const m=1+.15*b.tier;
     switch(b.type){
       case 'house': { const hl=houseLevel(b); cap+=4+b.tier+2*((b.lvl||1)-1)+2*(hl-1); r.gold+=.12*(hl-1); } break;
-      case 'farm': r.food+=.9*m*staff(b)*(has('agri')?1.3:1)*farmSeasonMul()*(mills.some(ml=>Math.hypot(ml.cx-b.cx,ml.cz-b.cz)<8.5)?1.25+.1*((mills.find(ml=>Math.hypot(ml.cx-b.cx,ml.cz-b.cz)<8.5).lvl||1)-1):1); break;
+      case 'farm': r.food+=.9*m*staff(b)*(has('agri')?1.3:1)*farmSeasonMul(b)*(mills.some(ml=>Math.hypot(ml.cx-b.cx,ml.cz-b.cz)<(ml.type==='watermill'?14:8.5))?1.25+.1*((mills.find(ml=>Math.hypot(ml.cx-b.cx,ml.cz-b.cz)<(ml.type==='watermill'?14:8.5)).lvl||1)-1):1); break;
       case 'lumber': b.nodes=nodesAround(b,'tree',4).length; if(b.nodes>0) r.wood+=(.18+.17*Math.min(b.nodes,6))*m*staff(b)*(has('axe')?1.3:1)*(season()===3?.8:1); break;
       case 'quarry': b.nodes=nodesAround(b,'rock',4).length; if(b.nodes>0) r.stone+=(.16+.14*Math.min(b.nodes,6))*m*staff(b)*(has('pick')?1.3:1); break;
       case 'market': r.gold+=(.5+S.pop*.012)*m*staff(b)*(has('trade')?1.5:1)*(S.laws.tariff?1.25:1); break;
@@ -3583,7 +3599,7 @@ function renderInfo(b){
   let html=`<button class="x" id="infoX">✕</button><div class="big">${icoH('b:'+b.type+':'+(b.lvl||1),d.ic)}</div><h3>${d.n}</h3><p>${d.d}</p><div id="i-dyn"></div>`;
   if(ups.length) html+='<div class="tr">'+ups.map(k=>{
     const U=UNITS[k], lock=S.era<U.era, can=!lock&&canAfford(unitCost(k));
-    return `<button class="btn" data-u="${k}" ${can?'':'disabled'} title="${U.n}">${lock?'🔒 ':icoH(k==='catapult'?'p:catapult':'c:'+k,U.ic)}${U.n}<br><small>${lock?ERAS[U.era].n:costStr(unitCost(k))}</small></button>`;
+    return `<button class="btn" data-u="${k}" ${can?'':'disabled'} title="${U.n}">${lock?'🔒 ':icoH(k==='catapult'?'p:catapult':'c:'+({scout:'archer',guard:'knight'}[k]||k),U.ic)}${U.n}<br><small>${lock?ERAS[U.era].n:costStr(unitCost(k))}</small></button>`;
   }).join('')+'</div>';
   if(done&&b.upT>0){ html+=`<div class="upb">🔨 Seviye ${b.lvl+1} yükseltiliyor… <span id="upLeft">${Math.ceil(b.upT)}</span> sn</div>`; }
   else if(done&&b.lvl<lvlMax(b)){ const uc=upCost(b), ne=LVL_ERA[b.lvl], lk=S.era<ne; html+=`<button class="btn brass" id="upBtn" style="width:100%;margin-top:6px" ${(lk||!canAfford(uc))?'disabled':''}>⬆ Seviye ${b.lvl+1} · ${lk?'🔒 '+ERAS[ne].n:costStr(uc)+' · ⏱️'+upTime(b)+' sn'}</button>`; }
@@ -4007,6 +4023,7 @@ function drawMinimap(){
   if(!MM.ctx||!S) return; const g=MM.ctx, W=160, k=W/(2*MM.R), X=x=>(x+MM.R)*k;
   g.fillStyle='#2f5a2c'; g.fillRect(0,0,W,W);
   g.fillStyle='#4f8a3f'; g.fillRect(X(-HALF),X(-HALF),HALF*2*k,HALF*2*k);
+  g.fillStyle='#3f7fa8'; g.beginPath(); g.arc(X(LAKE.x),X(LAKE.z),LAKE.r*k,0,7); g.fill(); if(RV.on){ g.strokeStyle='#3f7fa8'; g.lineWidth=7*k; g.beginPath(); for(let x=-MM.R;x<=45;x+=6) g.lineTo(X(x),X(RV.f(x))); g.stroke(); }
   for(let i=0;i<N;i++) for(let j=0;j<N;j++){
     const o=occ[i][j]; if(!o) continue; const x=X((i-N/2)*T), z=X((j-N/2)*T), s=T*k+.4;
     if(o.kind==='tree'){ g.fillStyle='#1f4a22'; g.fillRect(x,z,s,s); }
@@ -4040,7 +4057,7 @@ function frame4(raw){
   const ts=sc.right*2/sun.shadow.mapSize.x*4; sun.target.position.set(Math.round(cam.x/ts)*ts,cam.y||0,Math.round(cam.z/ts)*ts); sun.position.copy(u.uSunDir.value).multiplyScalar(120).add(sun.target.position); sun.target.updateMatrixWorld();
   envT-=raw; const ek=[Math.round(u.uNight.value*14),Math.round(u.uSunDir.value.y*10),Math.round(u.uCloud.value*4),S?S.weather:''].join(); if(ek!==envK&&envT<=0){ envK=ek; envT=1.2; GX.updateEnv(renderer,scene); }
 }
-function groundLists(){ return [soldiers,enemies,villagers,sheep,caravans,typeof campGuards!=='undefined'?campGuards:[]]; }
+function groundLists(){ return [window.porters||[],soldiers,enemies,villagers,sheep,caravans,typeof campGuards!=='undefined'?campGuards:[]]; }
 function groundPre(){
   for(const L of groundLists()) for(const u of L){ const m=u.mesh; if(m&&m.userData.gy){ m.position.y-=m.userData.gy; m.userData.gy=0; } }
   for(const a of arrows){ if(a.m&&a.m.userData.gy){ a.m.position.y-=a.m.userData.gy; a.m.userData.gy=0; } }
@@ -4108,6 +4125,7 @@ function frame(){
     if(window.NET) NET.tick(raw); fowTick(raw); drumTick(raw); villagerChat(raw); if(!S.paused) poiTick(raw*S.speed); if(!S.paused) harborTick(raw*S.speed);
     updateFX(S.paused&&!winFx?0:raw*Math.min(S.speed,2)); updateFloats(raw); updateZaps(raw); updateVis(S.paused?0:raw*Math.min(S.speed,3));
     if(winFx>0){ winFx-=raw; cam.yaw+=raw*.25; if(Math.random()<raw*4){ const x=cam.x+(Math.random()-.5)*30, z=cam.z+(Math.random()-.5)*30, cs=[[0xff4a4a,0xffd54a],[0x6ad1ff,0xffffff],[0x9a6aff,0xff9ad1],[0x7aff8a,0xffd54a]][Math.floor(Math.random()*4)]; burst(x,14+Math.random()*8,z,cs,40,10,.25,1.8,3); } }
+    if(window.tick5) tick5(raw);
     if(KRU()) animUnits(S.paused?0:raw*Math.min(S.speed,3));
     MM.t-=raw; if(MM.t<=0){ MM.t=.2; drawMinimap(); }
     uiT-=raw; if(uiT<=0){ refreshUI(); uiT=.25; if((selected||selV)&&mode.k==='select') renderInfo(); }
@@ -4253,6 +4271,7 @@ $('endMenu').onclick=()=>{ $('endScreen').style.display='none'; inSession=false;
 if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) window.addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
 boot().catch(err=>{ $('ldTxt').textContent='Hata: '+err.message; console.error(err); });
 </script>
+<script src="game5.js"></script>
 <script src="online.js"></script>
 <script src="lang-en.js"></script>
 </body>

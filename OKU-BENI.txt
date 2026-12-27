@@ -1,4 +1,4 @@
-KINGDOM - PC SURUMU (Surum 4.0)
+KINGDOM - PC SURUMU (Surum 5.0)
 
 1) Node.js'i kur (https://nodejs.org - LTS surumu). Bir kere yapman yeterli.
 2) Bu klasorde EXE-YAP.bat dosyasina cift tikla.
@@ -9,6 +9,17 @@ KINGDOM - PC SURUMU (Surum 4.0)
 Oyun icinde: F11 = tam ekran.
 Kontroller: sol tik insa/sec, sag tik surukle kamera, WASD gez, tekerlek zoom,
 Q/E dondur, X yik, 1-0 bina sec, Bosluk duraklat. Sol ustteki mini haritaya tiklayarak hizli gez.
+
+SURUM 5.0 YENILIKLERI
+- Uretim zincirleri: Odun > Kereste, Tas > Blok, Yiyecek > Bira, Yun > Kumas, Demir + Kereste > Silah.
+- Halk siniflari: Koylu > Zanaatkar > Tuccar > Soylu. Ihtiyaci karsilanan ev sinif atlar.
+- 11 yeni yapi: Bicki Evi, Tasci, Bira Imalathanesi, Koyun Agili, Dokumaci, Silahhane,
+  Su Degirmeni, Manastir, Adliye, Pazar Meydani, Kopru.
+- 3 yeni harita: Nehir Vadisi (dusman kopru ve gecitlerden gelir), Karli Gecit, Col Vahasi.
+- Yeni birlikler: Arbaletli, Kesifci, Kraliyet Muhafizi. Unvanlar: Lord'dan Imparator'a.
+- Her 10 dalgada kadim bir boss, 6 yeni karar olayi, Koprubasi senaryosu (kampanya 6. bolum).
+- Hamallar mallari el arabasiyla depoya tasir; depo yakinligi uretimi hizlandirir.
+- Birlikler artik golun ustunden yurumez. Eski kayitlar calisir (her maldan 60 hediye).
 
 SURUM 4.0 YENILIKLERI
 - Butun 3B modeller bastan yapildi (Blender + Python): 34 yapi x 5 seviye x 4 cag, agaclar,

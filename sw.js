@@ -1,6 +1,6 @@
 /* Kingdom — çevrimdışı önbellek (PWA) */
-const CACHE = 'kingdom-v4.0';
-const FILES = ['./', 'index.html', 'three.min.js', 'assets4.js', 'sounds.js', 'gfx.js', 'kr4.js', 'world4.js', 'online.js', 'lang-en.js', 'manifest.webmanifest',
+const CACHE = 'kingdom-v5.0';
+const FILES = ['./', 'index.html', 'three.min.js', 'assets4.js', 'assets5.js', 'assets6.js', 'assets7.js', 'sounds.js', 'gfx.js', 'kr4.js', 'world4.js', 'game5.js', 'online.js', 'lang-en.js', 'manifest.webmanifest',
   'icon.png', 'icon-192.png', 'icon-512.png', 'icon-maskable-192.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
